@@ -4,6 +4,13 @@ All notable changes to ImportKit are recorded here. The format follows [Keep a C
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-09
+
+### Changed
+
+- Updated the Node.js development types to `@types/node` 24.19.4.
+- Updated the GitHub Actions used to set up Node.js, run CodeQL and report OpenSSF Scorecard results.
+
 ## [1.0.1] - 2026-11-10
 
 ### Changed
@@ -98,7 +105,9 @@ Record IDs of file imports are unchanged, and 1.0 reads the checkpoint files tha
 
 - `importFile` with CSV and JSON Lines readers, sequential batches, stable record IDs, local checkpoints with an exclusive lock, and at-least-once recovery.
 
-[Unreleased]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v0.3.0...v1.0.0
 [0.3.0]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/Altitud-Studio-S-L-U/importkit/compare/v0.1.0...v0.2.0
